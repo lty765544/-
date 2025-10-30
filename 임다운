@@ -1,0 +1,105 @@
+<!doctype html>
+border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #fff;
+}
+.gallery-media { aspect-ratio: 4/3; object-fit: cover; width: 100%; height: auto; }
+.gallery-meta { padding: var(--space-3); font-size: 14px; color: var(--muted); }
+
+
+/* ========== 푸터 ========== */
+footer { border-top: 1px solid var(--border); padding: var(--space-6) 0; color: var(--muted); }
+
+
+/* 접근성: 포커스 표시 */
+:focus-visible { outline: 3px solid #84cc16; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<!-- 스킵 링크: 키보드 사용자용 -->
+<a href="#content" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">본문으로 건너뛰기</a>
+
+
+<!-- 고정 메뉴 -->
+<header class="header" role="banner">
+<nav class="nav" aria-label="주요">
+<div class="brand">My Brand</div>
+<div class="menu">
+<a href="#about" class="active">소개</a>
+<a href="#photos">사진</a>
+<a href="#contact">문의</a>
+</div>
+</nav>
+</header>
+
+
+<main id="content" class="container">
+<!-- 히어로 섹션: 간단 소개 -->
+<section id="about" class="hero">
+<h1 class="section-title">깔끔한 반응형 기본 템플릿</h1>
+<div class="card">
+<p>이 템플릿은 고정 메뉴와 3열 갤러리를 갖춘 심플한 스타터입니다. 모션(애니메이션) 없이 빠르게 시작할 수 있어요.</p>
+<p class="lead">색상과 폰트는 상단 <code>:root</code> 변수만 바꾸면 전체 스타일이 바뀝니다.</p>
+</div>
+</section>
+
+
+<!-- 사진 섹션 ① : 3장 -->
+<section id="photos" class="gallery">
+<h2 class="section-title">사진 갤러리</h2>
+<div class="gallery-grid">
+<!-- ✅ 여기의 src만 실제 이미지로 교체하세요 -->
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1015/800/600" alt="샘플 사진 1" />
+<figcaption class="gallery-meta">사진 설명 1</figcaption>
+</figure>
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1025/800/600" alt="샘플 사진 2" />
+<figcaption class="gallery-meta">사진 설명 2</figcaption>
+</figure>
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1035/800/600" alt="샘플 사진 3" />
+<figcaption class="gallery-meta">사진 설명 3</figcaption>
+</figure>
+</div>
+</section>
+
+
+<!-- 사진 섹션 ② : 3장 (복제해서 계속 사용 가능) -->
+<section class="gallery">
+<h2 class="section-title">추가 사진</h2>
+<div class="gallery-grid">
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1045/800/600" alt="샘플 사진 4" />
+<figcaption class="gallery-meta">사진 설명 4</figcaption>
+</figure>
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1055/800/600" alt="샘플 사진 5" />
+<figcaption class="gallery-meta">사진 설명 5</figcaption>
+</figure>
+<figure class="gallery-item">
+<img class="gallery-media" src="https://picsum.photos/id/1065/800/600" alt="샘플 사진 6" />
+<figcaption class="gallery-meta">사진 설명 6</figcaption>
+</figure>
+</div>
+</section>
+
+
+<!-- 문의 섹션 -->
+<section id="contact">
+<h2 class="section-title">문의</h2>
+<p>이메일: <a href="mailto:you@example.com">you@example.com</a></p>
+<p class="lead">간단한 정적 사이트라서 자바스크립트가 필요하지 않습니다.</p>
+</section>
+</main>
+
+
+<footer class="container">
+<small>© <span id="year"></span> My Brand. All rights reserved.</small>
+</footer>
+
+
+<!-- JS는 필수가 아니지만, 저작권 연도 자동 표기 정도만 사용합니다. -->
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
